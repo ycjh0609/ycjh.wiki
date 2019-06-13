@@ -1,2 +1,8 @@
 Front-end: React
-Back-end: 스프링
+
+Mobile: React-Native
+
+Back-end: Spring-boot
+
+
+
